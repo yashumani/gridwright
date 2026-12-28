@@ -20,6 +20,9 @@
     "@yashumani/gridwright-contracts": "workspace:*",
     "@yashumani/gridwright-react": "workspace:*"
   },
+  "devDependencies": {
+    "react": "19.3.1"
+  },
   "peerDependencies": { "react": ">=18" },
   "publishConfig": { "access": "public" },
   "engines": { "node": ">=20" }
