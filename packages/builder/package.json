@@ -46,6 +46,10 @@
     "@yashumani/gridwright-react": "workspace:*",
     "yaml": "^2.6.1"
   },
+  "devDependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
   "peerDependencies": {
     "react": ">=18",
     "react-dom": ">=18"

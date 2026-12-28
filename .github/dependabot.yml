@@ -29,6 +29,10 @@ updates:
     commit-message:
       prefix: "deps"
     groups:
+      # React DOM enforces exact version equality at runtime, even for patch
+      # releases. Keep the workspace test and app consumers paired (PR #68).
+      react-runtime:
+        patterns: ["react", "react-dom"]
       # One PR for the routine noise, so review attention goes to the ones that
       # actually change behaviour.
       dev-minor:

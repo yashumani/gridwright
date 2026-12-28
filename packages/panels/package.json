@@ -43,6 +43,9 @@
     "@yashumani/gridwright-engine": "workspace:*",
     "@yashumani/gridwright-expr": "workspace:*"
   },
+  "devDependencies": {
+    "react": "19.3.1"
+  },
   "peerDependencies": {
     "react": ">=18"
   },
